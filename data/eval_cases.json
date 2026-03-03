@@ -1,0 +1,92 @@
+[
+  {
+    "text": "Need ambulance now patient unconscious and bleeding heavily",
+    "expected_urgency": "high",
+    "expected_category": "medical"
+  },
+  {
+    "text": "Family trapped on rooftop flood water rising quickly",
+    "expected_urgency": "high",
+    "expected_category": "rescue"
+  },
+  {
+    "text": "No water supply in camp for 12 hours",
+    "expected_urgency": "medium",
+    "expected_category": "food_water"
+  },
+  {
+    "text": "Power lines down and road blocked near highway",
+    "expected_urgency": "medium",
+    "expected_category": "infrastructure"
+  },
+  {
+    "text": "Need tent after home roof damage",
+    "expected_urgency": "medium",
+    "expected_category": "shelter"
+  },
+  {
+    "text": "Request information about food distribution time",
+    "expected_urgency": "low",
+    "expected_category": "other"
+  },
+  {
+    "text": "Child has high fever and needs medicine",
+    "expected_urgency": "medium",
+    "expected_category": "medical"
+  },
+  {
+    "text": "Building collapsed two workers trapped inside help now",
+    "expected_urgency": "high",
+    "expected_category": "rescue"
+  },
+  {
+    "text": "Need drinking water and baby food at shelter",
+    "expected_urgency": "medium",
+    "expected_category": "food_water"
+  },
+  {
+    "text": "Electricity outage in district and network failure",
+    "expected_urgency": "medium",
+    "expected_category": "infrastructure"
+  },
+  {
+    "text": "No urgent issue just sharing camp attendance update",
+    "expected_urgency": "low",
+    "expected_category": "other"
+  },
+  {
+    "text": "Pregnant woman severe pain requires doctor urgently",
+    "expected_urgency": "high",
+    "expected_category": "medical"
+  },
+  {
+    "text": "People sleeping outside after evacuation need shelter",
+    "expected_urgency": "medium",
+    "expected_category": "shelter"
+  },
+  {
+    "text": "Help now house fire and two people trapped",
+    "expected_urgency": "high",
+    "expected_category": "rescue"
+  },
+  {
+    "text": "Need update on when bridge repairs will start",
+    "expected_urgency": "low",
+    "expected_category": "infrastructure"
+  },
+  {
+    "text": "Relief camp has no food for the whole day",
+    "expected_urgency": "high",
+    "expected_category": "food_water"
+  },
+  {
+    "text": "Can someone share location of nearest help desk",
+    "expected_urgency": "low",
+    "expected_category": "other"
+  },
+  {
+    "text": "Debris blocking entrance and residents cannot exit safely",
+    "expected_urgency": "high",
+    "expected_category": "rescue"
+  }
+]

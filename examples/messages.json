@@ -1,0 +1,22 @@
+[
+  {
+    "text": "Need ambulance now patient is unconscious and bleeding",
+    "source": "sms_gate_1"
+  },
+  {
+    "text": "Family trapped on rooftop because of flood water",
+    "source": "volunteer_app"
+  },
+  {
+    "text": "No drinking water available in shelter block C",
+    "source": "sms_gate_2"
+  },
+  {
+    "text": "Family trapped on rooftop because flood water is rising fast",
+    "source": "social_media_bot"
+  },
+  {
+    "text": "Request information about relief distribution timing",
+    "source": "helpline"
+  }
+]
